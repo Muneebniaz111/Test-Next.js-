@@ -2,7 +2,11 @@
 
 A modern, high-performance real estate discovery platform built with React and Next.js. AGAREO helps users explore and find properties in the United Arab Emirates with an intuitive interface and optimized performance.
 
-## 📋 Table of Contents
+## � Summary
+
+This project was developed with **Claude AI** as the primary AI assistance tool for code optimization, component structure, and implementation guidance. The UI and design structure were created using a **Figma reference prototype**, ensuring a professional and cohesive user experience. The project leverages Next.js, React, and Tailwind CSS to deliver a high-performance, production-ready real estate discovery platform with server-side rendering capabilities and optimized performance across all devices.
+
+## �📋 Table of Contents
 
 - [Project Overview](#project-overview)
 - [Features](#features)
